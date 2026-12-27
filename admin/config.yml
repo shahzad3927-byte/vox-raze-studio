@@ -3,27 +3,30 @@ backend:
   name: github
   repo: shahzad3927-byte/vox-raze-studio
   branch: main
-  base_url: https://voxrazestudio.netlify.app  # agar Netlify par alag link mile to baad mein badal dena
-  auth_endpoint: /.netlify/functions/auth      # OAuth proxy endpoint
+  base_url: https://voxrazestudio.netlify.app
+  auth_endpoint: /.netlify/functions/auth
 
 media_folder: "assets/audio"
 public_folder: "/assets/audio"
 
 collections:
-  - name: portfolio
+  - name: "portfolio"
     label: "Portfolio"
-    file: "assets/data/portfolio.json"
-    format: "json"
-    fields:
-      - label: "Samples"
-        name: "items"
-        widget: "list"
-        summary: "{{fields.title}} ({{fields.category}})"
+    files:
+      - name: "samples"
+        label: "Portfolio Samples"
+        file: "assets/data/portfolio.json"
+        format: "json"
         fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - label: "Category"
-            name: "category"
-            widget: "select"
-            options: ["Anime Dubbing", "Web Series", "Ads", "Narration"]
-          - { label: "Short description", name: "description", widget: "string", required: false }
-          - { label: "Audio file (MP3 recommended, about 128 kbps)", name: "audio", widget: "file", required: false }
+          - label: "Samples"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.category}})"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Anime Dubbing", "Web Series", "Ads", "Narration"]
+              - { label: "Short description", name: "description", widget: "string", required: false }
+              - { label: "Audio file (MP3 recommended, about 128 kbps)", name: "audio", widget: "file", required: false }
