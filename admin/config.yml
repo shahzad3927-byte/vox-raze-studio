@@ -1,10 +1,7 @@
 # Decap CMS configuration for VoxRaze Studio
 backend:
-  name: github
-  repo: shahzad3927-byte/vox-raze-studio
+  name: git-gateway
   branch: main
-  base_url: https://voxrazestudio.netlify.app
-  auth_endpoint: /.netlify/functions/auth
 
 media_folder: "assets/audio"
 public_folder: "/assets/audio"
