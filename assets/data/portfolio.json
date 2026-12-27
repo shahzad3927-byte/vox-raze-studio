@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "title": "Action Scene, Episode Clip", "category": "Anime Dubbing", "description": "High-energy Hindi anime performance", "audio": "" },
+    { "title": "Emotional Dialogue, Episode Clip", "category": "Anime Dubbing", "description": "Drama and emotion in Hindi", "audio": "" },
+    { "title": "Streaming Scene", "category": "Web Series", "description": "Conversational Hindi dubbing for OTT", "audio": "" },
+    { "title": "Brand Commercial", "category": "Ads", "description": "Energetic Hindi voice-over for ads", "audio": "" },
+    { "title": "Documentary Narration", "category": "Narration", "description": "Calm, authoritative Hindi narration", "audio": "" }
+  ]
+}
