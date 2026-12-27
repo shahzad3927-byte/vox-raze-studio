@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VoxRaze Studio | Professional Hindi Dubbing & Voice-Over</title>
+<meta name="description" content="VoxRaze Studio: professional Hindi dubbing for anime, web series, ads, and narration.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:title" content="VoxRaze Studio | Professional Hindi Dubbing & Voice-Over">
+<meta property="og:description" content="Professional Hindi dubbing for anime, web series, ads, and narration.">
+<meta property="og:image" content="assets/logo.webp.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.webp.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0B;--surface:#121214;--line:#24242a;--amber:#E8A33D;--amber-hi:#F2B453;--silver:#B9BEC6;--white:#F4F4F5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--silver);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;color:var(--white);line-height:1.15;font-weight:800}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:120px 0}
+.label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);font-weight:600;margin-bottom:18px;display:block}
+.h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.01em;margin-bottom:18px}
+.intro{max-width:560px;margin-bottom:64px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 28px;border-radius:4px;font:600 15px Inter,sans-serif;letter-spacing:.02em;cursor:pointer;transition:background .2s,color .2s,border-color .2s;border:1px solid transparent;white-space:nowrap}
+.btn-primary{background:var(--amber);color:#0A0A0B}
+.btn-primary:hover{background:var(--amber-hi)}
+.btn-ghost{border-color:#3a3a42;color:var(--white);background:transparent}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+.ico{width:28px;height:28px;stroke:var(--amber);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;height:76px;background:rgba(10,10,11,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--white);line-height:1}
+.brand img{width:42px;height:42px;object-fit:contain;border-radius:4px;flex:0 0 42px}
+.brand .name{font:800 17px Montserrat,sans-serif;letter-spacing:.12em}
+.brand .sub{display:block;font:600 10px Inter,sans-serif;letter-spacing:.38em;color:var(--silver);margin-top:5px}
+.menu{display:flex;gap:34px;list-style:none}
+.menu a{font-size:14px;color:var(--silver);transition:color .2s}
+.menu a:hover{color:var(--white)}
+.nav-cta{display:flex;align-items:center;gap:16px}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:1.5px;background:var(--white);transition:.25s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.burger[aria-expanded=true] span:nth-child(1){top:22px;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){top:22px;transform:rotate(-45deg)}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 110px;position:relative;overflow:hidden;background:radial-gradient(900px 500px at 78% 40%,rgba(232,163,61,.13),transparent 65%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center}
+.hero h1{font-size:clamp(42px,6.2vw,80px);letter-spacing:-.02em;margin-bottom:26px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .lede{font-size:19px;max-width:520px;margin-bottom:44px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-mark{position:relative;display:grid;place-items:center}
+.hero-mark img{width:100%;max-width:440px;border-radius:6px}
+.hero-meta{display:flex;gap:44px;margin-top:72px;padding-top:32px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-meta div{font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.hero-meta strong{display:block;font:700 15px Montserrat,sans-serif;color:var(--white);letter-spacing:.04em;text-transform:none;margin-bottom:4px}
+
+/* SERVICES */
+.services{background:var(--surface);border-block:1px solid var(--line)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc{background:var(--surface);padding:44px 36px;transition:background .25s}
+.svc:hover{background:#17171a}
+.svc .ico{margin-bottom:28px}
+.svc h3{font-size:19px;margin-bottom:12px}
+.svc p{font-size:15px}
+.svc.feature{grid-column:span 2;background:linear-gradient(135deg,rgba(232,163,61,.12),var(--surface) 70%);display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.svc.feature h3{font-size:28px;margin-bottom:14px}
+.badge{display:inline-block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--bg);background:var(--amber);padding:6px 12px;margin-bottom:22px;font-weight:700}
+.svc.feature ul{list-style:none;display:grid;gap:12px}
+.svc.feature li{display:flex;gap:12px;color:var(--white);font-size:15px}
+.svc.feature li::before{content:"";width:18px;height:1px;background:var(--amber);margin-top:12px;flex:0 0 18px}
+
+/* PORTFOLIO */
+.tabs{display:flex;border-bottom:1px solid var(--line);margin-bottom:40px;overflow-x:auto;scrollbar-width:none}
+.tab{background:none;border:0;padding:16px 4px;margin-right:36px;color:var(--silver);font:600 14px Inter,sans-serif;letter-spacing:.04em;cursor:pointer;position:relative;white-space:nowrap}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--amber);transform:scaleX(0);transition:transform .25s}
+.tab.on{color:var(--white)}
+.tab.on::after{transform:scaleX(1)}
+.grid-items{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.item{background:var(--surface);border:1px solid var(--line);padding:30px;display:flex;flex-direction:column;gap:18px}
+.item h3{font-size:18px;margin-bottom:6px}
+.item .meta{font-size:14px}
+.item audio{width:100%;height:44px}
+.item .pending{font-size:13px;color:#6f737b;border:1px dashed #33333a;padding:14px;text-align:center}
+.empty{grid-column:1/-1;color:#6f737b;text-align:center;padding:60px 0}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.step{padding:40px 28px 0 0}
+.step .no{font:700 13px Montserrat,sans-serif;color:var(--amber);letter-spacing:.14em;margin-bottom:22px;display:block}
+.step h3{font-size:18px;margin-bottom:10px}
+.step p{font-size:15px}
+
+/* FAQ */
+.faq{background:var(--surface);border-top:1px solid var(--line)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.faq-list details{border-bottom:1px solid var(--line);padding:24px 0}
+.faq-list details:first-child{border-top:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--white);font:600 17px Montserrat,sans-serif}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"";width:10px;height:10px;border-right:1.5px solid var(--amber);border-bottom:1.5px solid var(--amber);transform:rotate(45deg);transition:transform .25s;flex:0 0 10px;margin-top:-6px}
+.faq-list details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.faq-list details p{margin-top:14px;font-size:15px;max-width:680px}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:88px;align-items:start}
+.contact-info p{font-size:17px;margin-bottom:36px}
+form{display:grid;gap:22px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+label{display:grid;gap:8px;font-size:13px;letter-spacing:.04em;color:var(--silver)}
+input,select,textarea{background:transparent;border:0;border-bottom:1px solid #34343b;color:var(--white);padding:12px 0;font:400 16px Inter,sans-serif;width:100%;border-radius:0}
+select{appearance:none}
+select option{background:var(--surface)}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--amber)}
+textarea{min-height:110px;resize:vertical}
+input[type=file]{font-size:14px;padding:14px 0}
+.submit{justify-self:start}
+.ok{display:none;color:var(--amber);font-size:15px}
+
+/* FOOTER */
+footer{padding:64px 0 40px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.foot a.soc{font-size:14px;color:var(--silver);border-bottom:1px solid var(--line);padding-bottom:4px;transition:.2s}
+.foot a.soc:hover{color:var(--amber);border-color:var(--amber)}
+.legal{margin-top:44px;font-size:13px;color:#62666e;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* RESPONSIVE */
+@media (max-width:1000px){
+  section{padding:96px 0}
+  .hero-grid,.contact-grid,.faq-grid{grid-template-columns:1fr;gap:56px}
+  .hero-mark{order:-1}.hero-mark img{max-width:260px}
+  .hero-meta{gap:28px}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .svc.feature{grid-column:span 2;grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:48px}
+}
+@media (max-width:720px){
+  section{padding:80px 0}
+  .menu{position:fixed;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);display:none}
+  .menu.open{display:flex}
+  .menu li{border-bottom:1px solid var(--line)}
+  .menu a{display:block;padding:20px 24px;font-size:16px;color:var(--white)}
+  .burger{display:block}
+  .nav-cta .btn{display:none}
+  .hero{padding-top:130px}
+  .hero .lede{font-size:17px}
+  .hero-actions .btn{flex:1 1 100%}
+  .svc-grid,.grid-items,.row,.steps{grid-template-columns:1fr}
+  .svc.feature{grid-column:auto}
+  .step{padding-right:0;border-bottom:1px solid var(--line);padding-bottom:32px}
+  .svc{padding:36px 28px}
+  .item{padding:24px}
+  .foot{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="VoxRaze Studio home">
+      <img src="assets/logo.webp.png" alt="VoxRaze Studio logo" width="42" height="42">
+      <span>
+        <span class="name">VOXRAZE</span>
+        <span class="sub">STUDIO</span>
+      </span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#quote" class="btn btn-primary" style="height:44px;padding:0 22px">Get a Quote</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="label">Hindi Dubbing &amp; Voice-Over Studio</span>
+      <h1>Hindi Voices.<br><em>Cinematic Quality.</em></h1>
+      <p class="lede">Professional Hindi dubbing for anime, web series, ads, and narration.</p>
+      <div class="hero-actions">
+        <a href="#quote" class="btn btn-primary">Get a Quote</a>
+        <a href="https://instagram.com/voxrazestudio" target="_blank" rel="noopener" class="btn btn-ghost">DM on Instagram</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>Anime</strong>Dubbing</div>
+        <div><strong>Series</strong>Web &amp; OTT</div>
+        <div><strong>Ads</strong>Brand voice-over</div>
+        <div><strong>Narration</strong>Documentary</div>
+      </div>
+    </div>
+    <div class="hero-mark">
+      <img src="assets/logo.webp.png" alt="VoxRaze Studio VR logo" width="600" height="600">
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <span class="label">Services</span>
+    <h2 class="h2">Built for characters, stories, and brands.</h2>
+    <p class="intro">Every project gets the same care in casting, performance, and sound, from high-energy anime to a quiet documentary voice.</p>
+    <div class="svc-grid">
+      <article class="svc feature">
+        <div>
+          <span class="badge">Our Specialty</span>
+          <h3>Anime Dubbing</h3>
+          <p>Hindi dubbing for anime series and films, with voices chosen to match each character's personality and emotion, from action scenes to quiet dialogue.</p>
+        </div>
+        <ul>
+          <li>Character-matched voice casting</li>
+          <li>Timing aware of lip movement</li>
+          <li>Action, comedy, and drama performances</li>
+          <li>Clean, broadcast-ready audio</li>
+        </ul>
+      </article>
+      <article class="svc">
+        <svg class="ico" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <h3>Web Series Dubbing</h3>
+        <p>Natural, conversational Hindi dubbing for streaming series and OTT content.</p>
+      </article>
+      <article class="svc">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M3 10v4h4l8 4V6L7 10H3z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg>
+        <h3>Ads &amp; Commercials</h3>
+        <p>Energetic voice-overs for brand ads, promos, and digital campaigns.</p>
+      </article>
+      <article class="svc">
+        <svg class="ico" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        <h3>Narration &amp; Documentary</h3>
+        <p>Calm, authoritative narration for documentaries, explainers, and educational content.</p>
+      </article>
+      <article class="svc">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2"/></svg>
+        <h3>ADR</h3>
+        <p>Dialogue replacement for film and video where clean re-recording is needed.</p>
+      </article>
+      <article class="svc">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg>
+        <h3>Voice Casting</h3>
+        <p>We help you find the right voice artist for your character, project, or brand.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="wrap">
+    <span class="label">Portfolio</span>
+    <h2 class="h2">Listen to our work.</h2>
+    <p class="intro">Choose a category to hear our Hindi dubbing and voice-over samples.</p>
+    <div class="tabs" role="tablist" id="tabs">
+      <button class="tab on" data-cat="Anime Dubbing">Anime Dubbing</button>
+      <button class="tab" data-cat="Web Series">Web Series</button>
+      <button class="tab" data-cat="Ads">Ads</button>
+      <button class="tab" data-cat="Narration">Narration</button>
+    </div>
+    <div class="grid-items" id="items"><p class="empty">Loading samples...</p></div>
+  </div>
+</section>
+
+<section class="services" id="process">
+  <div class="wrap">
+    <span class="label">Process</span>
+    <h2 class="h2">Four clear steps.</h2>
+    <p class="intro">You always know where your project stands.</p>
+    <div class="steps">
+      <div class="step"><span class="no">01</span><h3>Brief &amp; Script</h3><p>Share your project, script, and reference material with us.</p></div>
+      <div class="step"><span class="no">02</span><h3>Casting</h3><p>We select the voice artist best suited to each character or brand.</p></div>
+      <div class="step"><span class="no">03</span><h3>Recording &amp; Mixing</h3><p>Professional studio recording, editing, and clean-up.</p></div>
+      <div class="step"><span class="no">04</span><h3>Final Delivery</h3><p>Review your files, request revisions if needed, and receive final WAV or MP3 files.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="label">FAQ</span>
+      <h2 class="h2">Questions, answered.</h2>
+      <p>Still have one? Send us a message on Instagram or use the quote form.</p>
+    </div>
+    <div class="faq-list">
+      <details><summary>What is the turnaround time?</summary><p>It depends on the length and complexity of the project. We share an estimated timeline after reviewing your brief and confirm your deadline before starting.</p></details>
+      <details><summary>Which file formats do you deliver?</summary><p>Final audio is delivered in WAV (high quality) and MP3. Other formats can be arranged on request.</p></details>
+      <details><summary>How many revisions are included?</summary><p>Reasonable revisions are included in every project so the final result matches your vision. We discuss the scope with you before starting.</p></details>
+      <details><summary>What do you need from me to start?</summary><p>The video or audio, the script or dialogue list if available, the target audience, and your deadline. Character notes and reference material are helpful too.</p></details>
+      <details><summary>Do you work with international clients?</summary><p>Yes. We deliver files digitally and communicate in English and Hindi.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <span class="label">Contact</span>
+      <h2 class="h2">Get a quote.</h2>
+      <p>Tell us about your project and we will get back to you with a quote. For a quick chat, message us on Instagram.</p>
+      <a href="https://instagram.com/voxrazestudio" target="_blank" rel="noopener" class="btn btn-ghost">DM on Instagram</a>
+    </div>
+
+    <div id="quote">
+      <form name="quote" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field" id="quoteForm">
+        <input type="hidden" name="form-name" value="quote">
+        <p style="display:none"><label>Do not fill: <input name="bot-field"></label></p>
+        <div class="row">
+          <label>Name *<input name="name" required autocomplete="name"></label>
+          <label>Email *<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <div class="row">
+          <label>Project type *
+            <select name="project_type" required>
+              <option value="">Select a service</option>
+              <option>Anime Dubbing</option>
+              <option>Web Series Dubbing</option>
+              <option>Ads &amp; Commercials</option>
+              <option>Narration &amp; Documentary</option>
+              <option>ADR</option>
+              <option>Voice Casting</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Deadline<input type="date" name="deadline"></label>
+        </div>
+        <label>Project details *<textarea name="message" required placeholder="Runtime, requirements, and anything we should know."></textarea></label>
+        <label>Attach script or reference (optional)<input type="file" name="attachment" accept=".pdf,.doc,.docx,.txt,.mp4,.mov,.wav,.mp3"></label>
+        <button type="submit" class="btn btn-primary submit">Send request</button>
+        <p class="ok" id="ok">Thank you. We have received your request and will reply soon.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a href="#top" class="brand">
+        <img src="assets/logo.webp.png" alt="" width="42" height="42" loading="lazy">
+        <span><span class="name">VOXRAZE</span><span class="sub">STUDIO</span></span>
+      </a>
+      <a class="soc" href="https://instagram.com/voxrazestudio" target="_blank" rel="noopener">Instagram &middot; @voxrazestudio</a>
+    </div>
+    <div class="legal">
+      <span>&copy; 2026 VoxRaze Studio. All rights reserved.</span>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
+
+// Portfolio: data comes from assets/data/portfolio.json, which the admin panel edits
+const itemsEl=document.getElementById('items');
+let portfolio=[];
+function render(cat){
+  const list=portfolio.filter(p=>p.category===cat);
+  if(!list.length){itemsEl.innerHTML='<p class="empty">New samples coming soon.</p>';return}
+  itemsEl.innerHTML='';
+  list.forEach(p=>{
+    const el=document.createElement('article');
+    el.className='item';
+    el.innerHTML='<div><h3></h3><p class="meta"></p></div>';
+    el.querySelector('h3').textContent=p.title||'';
+    el.querySelector('.meta').textContent=p.description||'';
+    if(p.audio){
+      const a=document.createElement('audio');
+      a.controls=true; a.preload='none'; a.src=p.audio;
+      a.addEventListener('play',()=>{
+        itemsEl.querySelectorAll('audio').forEach(o=>{if(o!==a)o.pause()});
+      });
+      el.appendChild(a);
+    } else {
+      el.insertAdjacentHTML('beforeend','<div class="pending">Sample coming soon</div>');
+    }
+    itemsEl.appendChild(el);
+  });
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+  t.classList.add('on');render(t.dataset.cat);
+}));
+fetch('assets/data/portfolio.json',{cache:'no-cache'})
+  .then(r=>r.json())
+  .then(d=>{portfolio=d.items||[];render('Anime Dubbing')})
+  .catch(()=>{itemsEl.innerHTML='<p class="empty">Samples could not be loaded.</p>'});
+
+document.getElementById('quoteForm').addEventListener('submit',()=>{
+  setTimeout(()=>{document.getElementById('ok').style.display='block'},300);
+});
+</script>
+</body>
+</html>
